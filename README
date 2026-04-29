@@ -1,0 +1,152 @@
+# 🏠 House Price Prediction & Data Analysis
+
+## 📌 Internship Project (QSkill - Python Development)
+
+
+---
+
+## 📖 Project Overview
+
+This project focuses on **data analysis and machine learning** using Python.
+The main objective is to analyze housing data and build a model to predict house prices based on key features.
+
+---
+
+## 🎯 Objectives
+
+* Load and analyze a dataset using **Pandas**
+* Perform **data cleaning and preprocessing**
+* Create **visualizations** using Matplotlib & Seaborn
+* Build a **Linear Regression model** to predict house prices
+* Extract meaningful **insights** from data
+
+---
+
+## 🛠️ Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-learn
+
+---
+
+## 📂 Dataset
+
+* Dataset contains housing-related features such as:
+
+  * Price (`exactPrice`)
+  * Carpet Area (`carpetArea`)
+  * Bedrooms
+  * Bathrooms
+* Data required preprocessing due to:
+
+  * Missing values
+  * Text values like "Sq-ft"
+  * Outliers
+
+---
+
+## ⚙️ Data Preprocessing
+
+* Removed non-numeric characters from `carpetArea`
+* Converted data into numeric format
+* Removed missing values using `.dropna()`
+* Selected important features for analysis
+
+---
+
+## 📊 Data Analysis & Visualization
+
+### ✔ Scatter Plot
+
+* Shows relationship between **Carpet Area and Price**
+* Observation: Larger area generally leads to higher price
+
+### ✔ Heatmap
+
+* Displays correlation between features
+* Strong correlation observed between:
+
+  * Carpet Area and Price
+  * Bedrooms and Price
+
+---
+
+## 🤖 Machine Learning Model
+
+### 🔹 Model Used:
+
+* Linear Regression
+
+### 🔹 Features:
+
+* Carpet Area
+* Bedrooms
+* Bathrooms
+
+### 🔹 Target:
+
+* Exact Price
+
+---
+
+## 📈 Model Evaluation
+
+* Used **R² Score** to evaluate performance
+* Compared:
+
+  * Actual Prices
+  * Predicted Prices
+
+---
+
+## 📉 Observations
+
+* House prices increase with area and number of rooms
+* Data contains some **outliers** affecting accuracy
+* Model performs reasonably well but can be improved
+
+---
+
+## 🚀 How to Run the Project
+
+1. Install required libraries:
+
+```
+pip install pandas matplotlib seaborn scikit-learn
+```
+
+2. Run the Python file:
+
+```
+python code.py
+```
+
+---
+
+## 📌 Future Improvements
+
+* Handle outliers more effectively
+* Use more features for better accuracy
+* Try advanced models like Random Forest
+
+---
+
+## 👨‍💻 Author
+
+**Praveen Kumar**
+
+---
+
+## ✅ Conclusion
+
+This project demonstrates the complete workflow of:
+
+* Data preprocessing
+* Visualization
+* Machine learning
+
+It provides a strong foundation in **data analysis and predictive modeling using Python**.
